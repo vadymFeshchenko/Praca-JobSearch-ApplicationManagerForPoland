@@ -1,5 +1,7 @@
 # Praca — Job Search & Application Manager for Poland
 
+**Note:** This repository contains only the description and screenshots. The source code is private; I'm happy to show it on request.
+
 Praca is a local job-search website. It collects job listings from Just Join IT, No Fluff Jobs, Pracuj.pl and OLX Praca, sorts them into categories, and estimates the required Polish and English levels. Data is stored locally in SQLite (`jobs.db`).
 
 Praca also helps you manage applications, work with multiple CVs, match vacancies against your skills, and receive Telegram or email notifications for new jobs and application reminders.
